@@ -25,4 +25,3 @@ Machine Learning student at Faculty of Artificial Intelligence, Kafrelsheikh Uni
 ## Background
 
 - DEPI Data Analysis.
-- With my team, shipped a Veda Glow Factory Power BI analysis covering 49.3K shipments over 24 months.
