@@ -1,16 +1,28 @@
-## Hi there 👋
+# Ahmed Ghaly
 
-<!--
-**AhmedGhaly88/AhmedGhaly88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning student at Faculty of Artificial Intelligence, Kafrelsheikh University.
 
-Here are some ideas to get you started:
+📍 Kafr El Sheikh, Egypt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- **Data Analysis:** Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, Excel
+- **Dashboards:** Power BI, Tableau
+- **Machine Learning:** Supervised learning, regression, classification, model evaluation
+- **Programming:** Python, C++
+
+## Featured Projects
+
+- [Laptop Market Dashboard](https://github.com/AhmedGhaly88/laptop-market-dashboard) — Power BI dashboard analyzing laptop prices, brands, and hardware specs to compare value across the market.
+- [Seoudi Orders Dashboard](https://github.com/AhmedGhaly88/seoudi-orders-powerbi-dashboard) — Power BI dashboard for Seoudi retail orders: sales trends, top products, and customer insights.
+- [Sales Report 2019](https://github.com/AhmedGhaly88/sales-report-2019) — Power BI sales performance report for 2019: revenue, regions, and product categories.
+
+## Currently
+
+- Building **MyDesk**, a local-first, offline study/document app with React, TypeScript, Electron, and Capacitor.
+- Studying Machine Learning and English toward B2.
+
+## Background
+
+- DEPI Data Analysis.
+- With my team, shipped a Veda Glow Factory Power BI analysis covering 49.3K shipments over 24 months.
